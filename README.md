@@ -79,6 +79,8 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge" />
 
 **GIS, Vision, Hardware IoT & Tools:**  
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
@@ -86,6 +88,7 @@
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
@@ -98,8 +101,8 @@
 <details open>
   <summary><b>🌐 1. Web & Mobile Development</b></summary>
 
-- 🎓 **University LMS Backend API** <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" height="18" />  
-    *RESTful backend architecture using Express, Prisma ORM, and PostgreSQL on Supabase.*
+- 🎓 [**E-Learning Kampus (`rpl-lms`) — Lead & Backend Programmer**](https://github.com/Luthfi1006/rpl-lms) <img src="https://img.shields.io/badge/Node.js_20+-43853D?style=flat-square&logo=node.js&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Express_4-404D59?style=flat-square&logo=express&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Prisma_6-3982CE?style=flat-square&logo=prisma&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/PostgreSQL_16-316192?style=flat-square&logo=postgresql&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/OpenAPI_3.0-6BA539?style=flat-square" height="18" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" height="18" />  
+    *Role: Backend Programmer & Lead Programmer (forked from [`rosifirdos/rpl-lms`](https://github.com/rosifirdos/rpl-lms)). Full-stack university LMS by Team Membangun Negeri (RPL 2026) with 16-meeting cycles, 3-role RBAC (Admin/Lecturer/Student), 24 Prisma models & 8 migrations — featuring JWT access/refresh auth, Zod validation, Helmet/rate-limit, private file storage (disk/Vercel Blob), digital attendance auto-close, assignments, timed quizzes, fail-closed UTS/UAS gatekeeping, audit trail & CSV export, deployed on Vercel.*
 - 🛒 **REST API E-Commerce** <img src="https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Nuxt.js-002E3B?style=flat-square&logo=nuxt.js&logoColor=00DC82" height="18" />  
     *Full-stack e-commerce platform powered by Go Gin Framework and Nuxt.js.*
 - 🕵️‍♂️ [**Personal Portfolio Website**](https://github.com/Luthfi1006/WEB-Portofolio) <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" height="18" />  
