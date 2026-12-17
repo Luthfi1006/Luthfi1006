@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B73,100:00D8FF&height=200&section=header&text=Muhamad%20Luthfi%20Abdullah&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20%7C%20Full-Stack%20Web%20%E2%80%A2%20Mobile%20(Flutter)%20%E2%80%A2%20IoT&descAlignY=58&descSize=15" width="100%" />
 
   <a href="https://github.com/denvercoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Mobile+App+Developer+(Flutter);IoT+Prototyping+%26+GIS+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Mobile+App+Developer+(Flutter);IoT+Prototyping+%26+GIS+Enthusiast;Cybersecurity+%26+Steganography" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -24,8 +24,8 @@
 > *"Turning ideas into functional web applications, cross-platform mobile apps, and smart IoT prototypes."*
 
 - 🎓 Undergraduate Informatics student at **Universitas PGRI Semarang (UPGRIS)**.
-- 💻 Experienced in building **Full-Stack Web Apps** (Golang, Node.js, Nuxt.js, PHP), **Mobile Apps (Flutter)**, and **ESP32 IoT Systems**.
-- 🌱 Passionate about backend architecture, mobile UI/UX, spatial data visualization (GIS), and computer networking.
+- 💻 Experienced in building **Full-Stack Web Apps** (Golang, Node.js, Nuxt.js, PHP, Flask), **Mobile Apps (Flutter)**, and **ESP32 IoT Systems**.
+- 🌱 Passionate about backend architecture, cybersecurity, mobile UI/UX, spatial data visualization (GIS), and computer networking.
 - 📍 Based in **Semarang & Pekalongan, Central Java**.
 
 ---
@@ -71,6 +71,7 @@
 <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 
 **Backend & Databases:**  
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
 <img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
@@ -79,7 +80,9 @@
 <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 
-**GIS, Hardware IoT & Tools:**  
+**GIS, Vision, Hardware IoT & Tools:**  
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
@@ -129,10 +132,12 @@
     *Secure package drop box powered by ESP32, relay module, and 12V solenoid door lock.*
 </details>
 
-<details>
-  <summary><b>🐍 4. Python, OOP & Cryptography</b></summary>
+<details open>
+  <summary><b>🛡️ 4. Cybersecurity, Cryptography & Python</b></summary>
 
-- 🛡️ **Classical Cryptography Desktop Suite** <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Tkinter_GUI-0078D4?style=flat-square" height="18" />  
+- 🧩 [**Stego-Cyber: Interactive Image Steganography & Robustness Lab**](https://github.com/Luthfi1006/stego-cyber) <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/AES--256--GCM-D14836?style=flat-square&logo=gnupg&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Reed--Solomon-F37623?style=flat-square" height="18" />  
+    *Dual-mode cybersecurity web lab comparing fragile PRNG-LSB vs. robust 8×8 DCT-QIM + Reed-Solomon ECC steganography, secured with AES-256-GCM (600k PBKDF2) & strict CSP zero-storage architecture; features a Step-by-Step Bit Animator, 8-layer Bitplane Viewer, 13-attack Robustness Lab, MSE/PSNR/SSIM metrics, and 64 automated tests.*
+- 🔐 **Classical Cryptography Desktop Suite** <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="18" /> <img src="https://img.shields.io/badge/Tkinter_GUI-0078D4?style=flat-square" height="18" />  
     *Desktop GUI applications implementing Caesar Cipher, Vigenère Cipher, Double Transposition, and Myszkowski Transposition.*
 - 🚙 **Vehicle Collection Management System** <img src="https://img.shields.io/badge/Python_OOP-3776AB?style=flat-square&logo=python&logoColor=white" height="18" />  
     *Object-Oriented Programming application implementing inheritance, encapsulation, and polymorphism.*
@@ -144,4 +149,70 @@
   <summary><b>📡 5. Computer Networking</b></summary>
 
 - 🏨 **Hotel Network Topology** <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" height="18" />  
-    *Multi
+    *Multi-floor enterprise network simulation and routing architecture.*
+- 🔀 **VLAN Network Segmentation** <img src="https://img.shields.io/badge/VLAN-003B73?style=flat-square" height="18" />  
+    *Department-based network segmentation design for PT Solusi Digital.*
+- 📶 **Wireless Network Architecture** <img src="https://img.shields.io/badge/WLAN-38B2AC?style=flat-square" height="18" />  
+    *Wireless networking concepts, access point placement, and security implementation studies.*
+</details>
+
+<details>
+  <summary><b>📐 6. Software Engineering</b></summary>
+
+- 📋 **CRM System Analysis** <img src="https://img.shields.io/badge/SRS_%26_UML-0078D4?style=flat-square" height="18" />  
+    *Requirements engineering, Use Case diagrams, User Stories, and SRS documentation.*
+- 📅 **Software Project Management** <img src="https://img.shields.io/badge/WBS_%26_RACI-563D7C?style=flat-square" height="18" />  
+    *Work Breakdown Structure, RACI matrix, project scheduling, budgeting, and risk management.*
+- ⚙️ **SDLC & DevOps Studies** <img src="https://img.shields.io/badge/DevOps-00ADD8?style=flat-square" height="18" />  
+    *Comparative studies on Waterfall, Agile, DevOps, and software effort estimation.*
+</details>
+
+<details>
+  <summary><b>🎨 7. Quality Assurance, UI/UX & Multimedia</b></summary>
+
+- 💳 **ShopeePay QRIS Functional Testing** <img src="https://img.shields.io/badge/QA_Testing-25D366?style=flat-square" height="18" />  
+    *End-to-end functional testing scenarios and test case documentation.*
+- 🚌 **Trans Semarang UI/UX Evaluation** <img src="https://img.shields.io/badge/UI%2FUX_Audit-E4405F?style=flat-square" height="18" />  
+    *User interface heuristic evaluation and mobile usability analysis.*
+- ✨ **Shneiderman's Eight Golden Rules** <img src="https://img.shields.io/badge/HCI_Design-38B2AC?style=flat-square" height="18" />  
+    *Human-Computer Interaction and interface design principles study.*
+- 🎬 **OTP Security Awareness 2D Animation** <img src="https://img.shields.io/badge/Adobe_Animate-D14836?style=flat-square" height="18" />  
+    *Multi-scene public service announcement animation with character rigging and lip-sync.*
+</details>
+
+<details>
+  <summary><b>💼 8. Business & Artificial Intelligence</b></summary>
+
+- 🎮 **GASIST (Game Asisten)** <img src="https://img.shields.io/badge/Business_Model_Canvas-F37623?style=flat-square" height="18" />  
+    *Startup business model validation and canvas for a gaming assistance service.*
+- 🧠 **Intelligent Systems: Present & Future** <img src="https://img.shields.io/badge/AI_Research-00D8FF?style=flat-square" height="18" />  
+    *Academic research paper exploring current and future intelligent system technologies.*
+</details>
+
+---
+
+### 🎯 Goals
+- 🚀 Improve programming and problem-solving skills.
+- 📱 Build cross-platform mobile apps with Flutter and scalable full-stack web services.
+- 🤖 Develop practical IoT hardware and software integrations.
+- 📐 Master software engineering and quality assurance best practices.
+- 💡 Contribute to impactful real-world technology projects.
+
+---
+
+### 📫 Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhamad-luthfi-abdullah-58841b3b5/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:luthfiabdullahmuhamad@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://wa.me/62895333227653"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://instagram.com/mluthfi_1006"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://github.com/Luthfi1006"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+</div>
+
+<br/>
+
+<p align="center">⭐ <i>Thank you for visiting my GitHub profile!</i> ⭐</p>
+
+<!-- Footer Gelombang -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D8FF,50:003B73,100:0D1117&height=120&section=footer" width="100%" />
